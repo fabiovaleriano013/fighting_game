@@ -1,4 +1,4 @@
-# ⚔ PyFighter 2D
+# PyFighter 2D
 
 ![Python](https://img.shields.io/badge/Python-3.8+-3776AB?logo=python&logoColor=white)
 ![Pygame](https://img.shields.io/badge/Pygame-2.x-2E8B57)
@@ -12,7 +12,7 @@ Totalmente orientado a objetos, modular e expansível — adicione personagens e
   <img src="docs/selecao.jpg" alt="Tela de seleção de personagens" width="720">
 </p>
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 - Modo versus local (2 jogadores no mesmo teclado)
 - Física simples com gravidade, pulo, agachar, ataque e defesa
@@ -23,7 +23,7 @@ Totalmente orientado a objetos, modular e expansível — adicione personagens e
 
 ---
 
-## 🚀 Instalação e Execução
+## Instalação e Execução
 
 ### 1. Instale as dependências
 ```bash
@@ -39,7 +39,7 @@ python main.py
 
 ---
 
-## 🎮 Controles
+## Controles
 
 | Ação          | Jogador 1 | Jogador 2 |
 |---------------|-----------|-----------|
@@ -55,7 +55,7 @@ python main.py
 
 ---
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 fighting_game/
@@ -89,7 +89,7 @@ fighting_game/
 
 ---
 
-## 👤 Como Adicionar um Novo Personagem
+## Como Adicionar um Novo Personagem
 
 1. Crie uma pasta com o nome do personagem em `assets/personagens/`:
    ```
@@ -123,7 +123,7 @@ fighting_game/
 
 ---
 
-## 🗺 Como Adicionar um Novo Mapa
+## Como Adicionar um Novo Mapa
 
 1. Coloque uma imagem em `assets/mapas/`:
    ```
@@ -138,7 +138,7 @@ fighting_game/
 
 ---
 
-## 🏗 Arquitetura
+## Arquitetura
 
 ```
 main.py
@@ -165,7 +165,7 @@ MAIN_MENU → CHARACTER_SELECT → MAP_SELECT → MUSIC_SELECT → FIGHTING → 
 
 ---
 
-## ⚙ Configurações Ajustáveis
+## Configurações Ajustáveis
 
 | Arquivo       | Constante          | Descrição                        |
 |---------------|--------------------|----------------------------------|
@@ -182,7 +182,7 @@ MAIN_MENU → CHARACTER_SELECT → MAP_SELECT → MUSIC_SELECT → FIGHTING → 
 
 ---
 
-## 🔧 Dicas de Expansão
+## Dicas de Expansão
 
 - **Adicionar sons:** Use `pygame.mixer.Sound` no `fighter.py` nos métodos `_start_attack` e `take_damage`.
 - **Música de fundo:** Coloque faixas em `assets/musicas/` e escolha a trilha no menu de configuração ou antes da luta.
@@ -194,13 +194,13 @@ MAIN_MENU → CHARACTER_SELECT → MAP_SELECT → MUSIC_SELECT → FIGHTING → 
 
 ---
 
-## 📋 Requisitos
+## Requisitos
 
 - Python 3.8+
 - Pygame 2.1+
 
 ---
 
-## 👤 Autor
+## Autor
 
 **Fábio Valeriano** — [github.com/fabiovaleriano013](https://github.com/fabiovaleriano013)
