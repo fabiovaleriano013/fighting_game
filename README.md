@@ -1,7 +1,25 @@
 # ⚔ PyFighter 2D
 
-Jogo de luta 2D desenvolvido em Python com Pygame.
+![Python](https://img.shields.io/badge/Python-3.8+-3776AB?logo=python&logoColor=white)
+![Pygame](https://img.shields.io/badge/Pygame-2.x-2E8B57)
+![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)
+
+Jogo de luta 2D local para dois jogadores, desenvolvido em Python com Pygame.
 Totalmente orientado a objetos, modular e expansível — adicione personagens e mapas sem tocar no código.
+
+<p align="center">
+  <img src="docs/luta.jpg" alt="Luta no laboratório de informática" width="720"><br>
+  <img src="docs/selecao.jpg" alt="Tela de seleção de personagens" width="720">
+</p>
+
+## ✨ Funcionalidades
+
+- Modo versus local (2 jogadores no mesmo teclado)
+- Física simples com gravidade, pulo, agachar, ataque e defesa
+- HUD com barras de vida e cronômetro de luta
+- Seleção de personagem, mapa e música, com tela de vitória e revanche
+- **Personagens e mapas carregados dinamicamente das pastas de assets** — basta adicionar imagens
+- Arquitetura em *state machine*, com cada tela isolada em sua própria classe
 
 ---
 
@@ -12,15 +30,12 @@ Totalmente orientado a objetos, modular e expansível — adicione personagens e
 pip install -r requirements.txt
 ```
 
-### 2. Gere os assets de teste (sprites e mapas placeholder)
-```bash
-python generate_assets.py
-```
-
-### 3. Execute o jogo
+### 2. Execute o jogo
 ```bash
 python main.py
 ```
+
+> O repositório já inclui personagens e mapas. Para gerar sprites *placeholder* extras (personagens `guerreiro` e `ninja`), rode `python generate_assets.py`.
 
 ---
 
@@ -57,19 +72,19 @@ fighting_game/
 │
 └── assets/
     ├── personagens/
-    │   ├── guerreiro/
+    │   ├── netto/
     │   │   ├── idle/       (idle_00.png, idle_01.png, ...)
     │   │   ├── walk/
     │   │   ├── attack/
     │   │   ├── jump/
     │   │   ├── crouch/
     │   │   └── defend/
-    │   └── ninja/
+    │   └── lucio/
     │       └── ... (mesma estrutura)
     │
     └── mapas/
-        ├── arena_volcano.png
-        └── templo_antigo.png
+        ├── lab15.png
+        └── predio_info.png
 ```
 
 ---
@@ -183,3 +198,9 @@ MAIN_MENU → CHARACTER_SELECT → MAP_SELECT → MUSIC_SELECT → FIGHTING → 
 
 - Python 3.8+
 - Pygame 2.1+
+
+---
+
+## 👤 Autor
+
+**Fábio Valeriano** — [github.com/fabiovaleriano013](https://github.com/fabiovaleriano013)

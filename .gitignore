@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+.env/
+
+# Variáveis de ambiente (use .env.example como modelo)
+.env
+*.env
+!.env.example
+
+# Django
+db.sqlite3
+media/
+staticfiles/
+
+# IDE / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
